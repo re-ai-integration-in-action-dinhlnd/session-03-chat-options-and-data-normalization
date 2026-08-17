@@ -1,0 +1,10 @@
+spring:
+  ai:
+    ollama:
+      base-url: http://localhost:11434
+      chat:
+        options:
+#          model: qwen2.5:1.5b
+           model: llama3.2:1b
+#          temperature: 0.2
+#          top-p: 0.9
